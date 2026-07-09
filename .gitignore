@@ -22,3 +22,5 @@ implementation_plan.md
 walkthrough.md
 *.log
 .system_generated/
+config.bat
+node_modules
